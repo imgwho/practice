@@ -1,0 +1,174 @@
+[
+  {
+    "source": "imgwho/10daydemo",
+    "commit": "59f5415b1563f042fce9ea9b6d09adae4cfcd901",
+    "destination": "_projects/frontend/10daydemo",
+    "site": "https://imgwho.github.io/10daydemo/",
+    "source_files": 33,
+    "included": 33,
+    "modified": [],
+    "omitted": 0,
+    "note": ""
+  },
+  {
+    "source": "imgwho/test",
+    "commit": "74e78eda0c2e28b206111b288ede3a17cbf74dad",
+    "destination": "_projects/frontend/nuxt-starter",
+    "site": "https://imgwho.github.io/test/",
+    "source_files": 21,
+    "included": 19,
+    "modified": [],
+    "omitted": 2,
+    "note": "略去本机构建缓存和空白文本文件。"
+  },
+  {
+    "source": "imgwho/nuxtblog",
+    "commit": "f7b5be128ecb5e140744e18c36a931633571e3b6",
+    "destination": "_projects/frontend/nuxt-blog",
+    "site": null,
+    "source_files": 22,
+    "included": 22,
+    "modified": [],
+    "omitted": 0,
+    "note": "原项目引用 [olayinkaos/nuxt-ssr-blog](https://github.com/olayinkaos/nuxt-ssr-blog)，附上游 MIT 许可。"
+  },
+  {
+    "source": "imgwho/jirengu",
+    "commit": "a5451b8f7c4438a5839d790d199e8ab823119208",
+    "destination": "_projects/frontend/vue-resume",
+    "site": "https://imgwho.github.io/jirengu/",
+    "source_files": 71,
+    "included": 3,
+    "modified": [],
+    "omitted": 68,
+    "note": "与 [原有 Vue 简历](https://github.com/imgwho/practice/tree/master/vue10-vuex4) 的 20 个 src 文件逐项一致。本目录保留独立版本的说明、入口和 package.json。比对时可在本地将这两个文件覆盖到原有目录的副本。排除构建产物。"
+  },
+  {
+    "source": "imgwho/imoocmovie",
+    "commit": "b6250da160b64e29742c200edffaf1af6c9e33aa",
+    "destination": "_projects/backend/imoocmovie",
+    "site": null,
+    "source_files": 38,
+    "included": 38,
+    "modified": [
+      "app.js"
+    ],
+    "omitted": 0,
+    "note": "会话密钥从 `SESSION_SECRET` 环境变量读取。"
+  },
+  {
+    "source": "imgwho/KoaWechat",
+    "commit": "12ee2db9a25b361921f788e1e4bb30a557771f83",
+    "destination": "_projects/backend/koa-wechat",
+    "site": null,
+    "source_files": 8,
+    "included": 7,
+    "modified": [
+      "app.js"
+    ],
+    "omitted": 1,
+    "note": "使用环境变量 `WECHAT_APP_ID`、`WECHAT_APP_SECRET` 和 `WECHAT_TOKEN`。令牌缓存在本地 `config/wechat.txt`，禁止提交。"
+  },
+  {
+    "source": "imgwho/ONE-nodejs",
+    "commit": "12b6a056aaf459e6abe828cb6780aad2ecdc01e3",
+    "destination": "_projects/backend/one-image",
+    "site": null,
+    "source_files": 2,
+    "included": 2,
+    "modified": [
+      "README.md"
+    ],
+    "omitted": 0,
+    "note": "入口是 `oneimg.js`。"
+  },
+  {
+    "source": "imgwho/GetIns",
+    "commit": "6b118034eb81591994ec0aa9787a7ff3247ae8f6",
+    "destination": "_projects/python/instagram-image",
+    "site": null,
+    "source_files": 2,
+    "included": 2,
+    "modified": [],
+    "omitted": 0,
+    "note": ""
+  },
+  {
+    "source": "imgwho/sketch",
+    "commit": "2781b102f18ae337af9f9eab40cbcddc7188c0ff",
+    "destination": "_projects/python/sketch",
+    "site": null,
+    "source_files": 1452,
+    "included": 3,
+    "modified": [
+      "README.md"
+    ],
+    "omitted": 1449,
+    "note": "保留脚本和依赖记录，仅供阅读。根据 [unDraw 许可](https://undraw.co/license)，不收录 SVG 合集或 ZIP，请勿批量抓取或再分发。"
+  },
+  {
+    "source": "imgwho/VolleyDemo",
+    "commit": "75d03c99667fe22d94f2efd13fb1ded5d4f83e1e",
+    "destination": "_projects/mobile/volley-demo",
+    "site": null,
+    "source_files": 301,
+    "included": 113,
+    "modified": [
+      "volley/build.gradle"
+    ],
+    "omitted": 188,
+    "note": "保留 Android 应用和 Volley 库源码，略去 IDE 状态、编译输出和旧发布脚本。原工程使用 Android SDK 23 与 Gradle 2.10。运行前需在可信环境重新生成 Gradle wrapper。Volley 代码沿用 Apache-2.0，见 `volley/LICENSE`。"
+  },
+  {
+    "source": "imgwho/blogtemp",
+    "commit": "06e4f2370b6c54619cdea53d2990bc08e65fa25c",
+    "destination": "_projects/templates/hexo-blog",
+    "site": null,
+    "source_files": 68,
+    "included": 66,
+    "modified": [
+      "_config.yml"
+    ],
+    "omitted": 2,
+    "note": "保留 Hux 主题及 Apache-2.0 许可证。移除原站域名、统计与自动发布设置。"
+  },
+  {
+    "source": "imgwho/goods",
+    "commit": "de055c947603d89255c7b3fc476b4171242ce97d",
+    "destination": "_projects/showcase/goods",
+    "site": "https://imgwho.github.io/goods/",
+    "source_files": 38,
+    "included": 38,
+    "modified": [],
+    "omitted": 0,
+    "note": ""
+  },
+  {
+    "source": "imgwho/chuango",
+    "commit": "5025bac609abe9c604571b71a252426bf041cfe9",
+    "destination": "_projects/showcase/chuango",
+    "site": "https://imgwho.github.io/chuango/",
+    "source_files": 165,
+    "included": 164,
+    "modified": [
+      "index.html",
+      "test.html"
+    ],
+    "omitted": 1,
+    "note": "保留原始画面和交互，移除背景音与自动播放逻辑。"
+  },
+  {
+    "source": "imgwho/liangku",
+    "commit": "d7a1175f6d1f75de0a8822495d045f59fcb47c00",
+    "destination": "_projects/showcase/liangku",
+    "site": "https://imgwho.github.io/liangku/",
+    "source_files": 75,
+    "included": 75,
+    "modified": [
+      "images/lianyunxian.mp4",
+      "images/qianxi.mp4"
+    ],
+    "omitted": 0,
+    "note": "保留图表、地图和视频画面，两个视频已去除音轨。"
+  }
+]

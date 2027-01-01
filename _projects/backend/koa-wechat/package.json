@@ -1,0 +1,22 @@
+{
+  "name": "weixin",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bluebird": "^3.4.6",
+    "fs": "0.0.1-security",
+    "koa": "^1.2.4",
+    "path": "^0.12.7",
+    "raw-body": "^2.1.7",
+    "request": "^2.75.0",
+    "sha1": "^1.1.1",
+    "xml2js": "^0.4.17"
+  }
+}
