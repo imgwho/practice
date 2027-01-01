@@ -1,0 +1,3 @@
+[submodule "carousel-slider"]
+	path = 轮播/slider
+	url = https://github.com/LiFBoy/slider.git
